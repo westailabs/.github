@@ -31,7 +31,7 @@ Hands-on material for learning how AI agents and inference work by building them
 
 ## The Nebulus platform
 
-The rest of the stack we build and run on. Each of these repositories has working code.
+Earlier platform work and reference builds. Each of these repositories has working code.
 
 - **[nebulus-prime](https://github.com/westailabs/nebulus-prime)** — A containerized local AI platform for Linux and NVIDIA hardware.
 - **[nebulus-edge](https://github.com/westailabs/nebulus-edge)** — Local AI for Apple Silicon: MLX inference, agent hosting, and edge deployment.
